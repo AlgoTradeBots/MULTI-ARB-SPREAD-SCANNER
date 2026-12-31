@@ -132,6 +132,12 @@ exchanges:
 📬 Get Full Access & Setup Support
 
 Interested in running MULTI ARB SPREAD SCANNER locally on your macOS or Windows machine?
+
+
 • 💬 Telegram: https://t.me/ira_ex (@ira_ex)
+
+
 • 📺 YouTube Video Guide: https://youtu.be/_olIQ7j3xHM?si=BfCPFlc6P5TihnCI
+
+
 • 💼 Freelancehunt Portfolio: https://freelancehunt.com/freelancer/AlgoTradeBots.html
