@@ -89,10 +89,26 @@ Independently toggle any exchange on or off (enabled: true/false), set custom ta
  * Read-Only API Security: Never requires trading or withdrawal permissions. Exchanges like Bitget, KuCoin, Kraken, Hyperliquid, and Aster work out of the box without keys, while optional Read-Only keys for Bybit, MEXC, Binance, and OKX unlock automated smart contract and deposit/withdrawal status verification.
 
  * Dynamic Bandwidth Weighting (weight_pct): Automatically redistributes token sampling quotas across active exchanges whenever you disable unused venues.
+general: enable_bridge_arb: false min_trade_usdt: 5.0 scan_interval_sec: 3 table_rows_limit: 35 trade_amount_usdt: 100.0
+
+risk_management: max_slippage_pct: 0.5 min_spread_bridge_pct: 4.0 min_spread_instant_pct: 1.0 min_spread_transfer_pct: 1.0
+
+token_discovery: wallet_check_interval_sec: 120 auto_discovery: true max_auto_tokens: 300 min_dex_liquidity_usd: 1000 min_market_cap_usd: 1000 use_watchlist: true
+
+networks: ARBITRUM: chain_id: 42161 enabled: false est_gas_usd: 0.05 name: Arbitrum type: EVM AVALANCHE: chain_id: 43114 enabled: false est_gas_usd: 0.05 name: Avalanche type: EVM BASE: chain_id: 8453 enabled: true est_gas_usd: 0.03 name: Base type: EVM BSC: chain_id: 56 enabled: true est_gas_usd: 0.15 name: BNB Chain type: EVM ETH: chain_id: 1 enabled: false est_gas_usd: 4.5 name: Ethereum type: EVM OPTIMISM: chain_id: 10 enabled: false est_gas_usd: 0.02 name: Optimism type: EVM POLYGON: chain_id: 137 enabled: false est_gas_usd: 0.01 name: Polygon type: EVM SOL: enabled: true est_gas_usd: 0.02 name: Solana type: SOL HYPEREVM: chain_id: 999 enabled: false est_gas_usd: 0.05 name: HyperEVM type: EVM
+
+watchlist:
+
+contract: EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm decimals: 6 enabled: true network: SOL symbol: WIF
+contract: JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN decimals: 6 enabled: true network: SOL symbol: JUP
+contract: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 decimals: 5 enabled: true network: SOL symbol: BONK
+contract: HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 decimals: 6 enabled: true network: SOL symbol: PYTH
+exchanges: bitget: enabled: true taker_fee_pct: 0.1 weight_pct: 25 api_key: "" api_secret: "" password: "" bybit: enabled: true taker_fee_pct: 0.1 weight_pct: 25 api_key: "" api_secret: "" gate: enabled: true taker_fee_pct: 0.1 weight_pct: 25 api_key: "" api_secret: "" kraken: enabled: false taker_fee_pct: 0.26 weight_pct: 15 api_key: "" api_secret: "" kucoin: enabled: false taker_fee_pct: 0.1 weight_pct: 25 api_key: "" api_secret: "" password: "" mexc: enabled: true taker_fee_pct: 0.1 weight_pct: 25 api_key: "" api_secret: "" okx: enabled: false taker_fee_pct: 0.1 weight_pct: 25 api_key: "" api_secret: "" password: "" whitebit: enabled: false taker_fee_pct: 0.1 weight_pct: 25 api_key: "" api_secret: "" binance: enabled: false taker_fee_pct: 0.1 weight_pct: 25 api_key: "" api_secret: "" hyperliquid: enabled: false taker_fee_pct: 0.05 weight_pct: 15 aster: enabled: false taker_fee_pct: 0.05 weight_pct: 15
+
 stream_and_proxy:
   language: "EN"
   stream_mode: false
-  contact_info: "Telegram: @ira_ex"
+  contact_info: "Telegram: @____"
   proxy_url: ""
   jupiter_api_key: "YOUR_FREE_JUPITER_API_KEY"
   hide_exchange_above_pct: 1.5
@@ -262,6 +278,7 @@ exchanges:
     enabled: false
     taker_fee_pct: 0.05
     weight_pct: 15
+```
 
 📬 Get Full Access & Setup Support
 
