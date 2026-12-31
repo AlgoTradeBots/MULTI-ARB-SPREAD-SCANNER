@@ -60,7 +60,6 @@ Independently toggle any exchange on or off (enabled: true/false), set custom ta
 • Supported CEX & Perp/Orderbook Venues: Bybit, Bitget, Gate.io, MEXC, Binance, OKX, KuCoin, WhiteBIT, Kraken, Hyperliquid, and Aster.
 • Read-Only API Security: Never requires trading or withdrawal permissions. Exchanges like Bitget, KuCoin, Kraken, Hyperliquid, and Aster work out of the box without keys, while optional Read-Only keys for Bybit, MEXC, Binance, and OKX unlock automated smart contract and deposit/withdrawal status verification.
 • Dynamic Bandwidth Weighting (weight_pct): Automatically redistributes token sampling quotas across active exchanges whenever you disable unused venues.
-📄 Sample Configuration (config.example.yaml)
 stream_and_proxy:
   language: "EN"
   stream_mode: false
@@ -108,7 +107,6 @@ networks:
     est_gas_usd: 0.02
     name: Solana
     type: SOL
-  # ARBITRUM, AVALANCHE, ETH, OPTIMISM, POLYGON, HYPEREVM available via enabled: true/false
 
 exchanges:
   bitget:
@@ -127,7 +125,6 @@ exchanges:
     enabled: true
     taker_fee_pct: 0.1
     weight_pct: 25
-  # binance, okx, kucoin, whitebit, kraken, hyperliquid, aster available via enabled: true/false
 
 📬 Get Full Access & Setup Support
 
