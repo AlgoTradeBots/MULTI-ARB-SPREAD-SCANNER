@@ -31,7 +31,7 @@ Every parameter of the scanner is controlled through a clean, human-readable con
 
  * stream_mode & hide_exchange_above_pct: Built-in privacy mode for live streaming or screen sharing—automatically masks exchange names under a custom badge whenever a spread exceeds your chosen threshold (e.g., 1.5%).
 
- * contact_info: Custom banner text displayed in the terminal header (e.g., "Telegram: @ira_ex").
+ * contact_info: Custom banner text displayed in the terminal header (e.g., "Telegram: @_____").
 
  * proxy_url: Full support for HTTP / SOCKS5 proxies to bypass regional restrictions or distribute rate limits.
 
@@ -90,8 +90,7 @@ Independently toggle any exchange on or off (enabled: true/false), set custom ta
 
  * Dynamic Bandwidth Weighting (weight_pct): Automatically redistributes token sampling quotas across active exchanges whenever you disable unused venues.
 
-
-
+What it looks like in the scanner settings:
 
 stream_and_proxy:
 
@@ -433,10 +432,6 @@ exchanges:
 Interested in running MULTI ARB SPREAD SCANNER locally on your macOS or Windows machine?
 
 
-• 💬 Telegram: https://t.me/ira_ex (@ira_ex)
-
-
-• 📺 YouTube Video Guide: https://youtu.be/_olIQ7j3xHM?si=BfCPFlc6P5TihnCI
-
-
-• 💼 Freelancehunt Portfolio: https://freelancehunt.com/freelancer/AlgoTradeBots.html
+* 💬 **Telegram:** https://t.me/ira_ex (**@ira_ex**)
+* 📺 **YouTube Video Guide:** https://youtu.be/_olIQ7j3xHM?si=BfCPFlc6P5TihnCI
+* 💼 **Freelancehunt Portfolio:** https://freelancehunt.com/freelancer/AlgoTradeBots.html
